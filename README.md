@@ -29,11 +29,13 @@ Qu'est-ce que je pourrais dire pour me présenter...🤔💭
 - **[Nathoup2p](https://github.com/supfoxlevrai/Nathoup2p)** — Démarche de conception d'une messagerie Peer To Peer (P2P) en Java&JS.
 - **[DOM-Factory](https://github.com/supfoxlevrai/DOM-Factory)** — _"Et si les objets du quotidien étaient sur un simple navigateur 😳."_
 - 🔒 **[NScript](https://github.com/supfoxlevrai/Nscript)** — Langage de Programmation Orienté Jeux (POJ), inspiré des triptyques Java/C++/Python et du défunt ActionScript.
-  - 📍 Phase actuelle : stabilisation de la grammaire (Jalon 1 validé)
-  - ✅ Spécifications : 12 fiches de conception (genèse, manifeste, fiches techniques)
-  - ✅ Pipeline Lexer/Parser généré avec ANTLR4 (Java/Maven)
-  - ✅ Grammaire étape 1 : variables, affectations, expressions, appels de fonction
-  - 🔄 Prochaine étape : Visitor (arbre ANTLR → AST)
+ - 📍 Phase actuelle : Jalon 5 — structures de contrôle intégrées au langage
+- ✅ Spécifications : 12 fiches de conception (genèse, manifeste et fiches techniques)
+- ✅ Grammaire ANTLR4 et génération avec Maven
+- ✅ Visitor ANTLR → AST et interpréteur en Java
+- ✅ Variables, expressions, opérateurs et vérifications de types à l’exécution
+- ✅ Structures de contrôle : `if/else`, `while`, `repeat`, `match`
+- ⏭️ Prochaines étapes : stabilisation, puis fonctions, tableaux et vérification sémantique
 - 🔒 **[NoClass](https://github.com/supfoxlevrai/noclass)** — Langage de programmation expérimental et minimaliste pensé pour faire de l'objet « sans élégance » et sans le mot-clé `class` (piloté par la casse, des sigils et des flux à la Unix).
   - 📍 Phase actuelle : développement du préprocesseur (`preproc_jourdain.sh`) & identité visuelle
   - ✅ Spécifications v0.3 : règle de casse (Moules vs instances), pattern matching par symboles, redirections (`1>`, `2>`) et imports (`<`, `<<`, `<<<`)
