@@ -26,6 +26,9 @@ Qu'est-ce que je pourrais dire pour me présenter...🤔💭
 - **[Nathoup2p](https://github.com/supfoxlevrai/Nathoup2p)** — Démarche de conception d'une messagerie Peer To Peer (P2P) en Java&JS.
 - **[DOM-Factory](https://github.com/supfoxlevrai/DOM-Factory)** — _"Et si les objets du quotidien étaient sur un simple navigateur 😳."_
 - 🔒 **[NScript](https://github.com/supfoxlevrai/Nscript)** — Langage de Programmation Orienté Jeux (POJ), inspiré des triptyques Java/C++/Python et du défunt ActionScript.
+  >
+  > 🚧 **Statut : stabilisation de la grammaire.** Aucune version utilisable pour l'instant.
+  >
   - 📍 Phase actuelle : Jalon 5 — structures de contrôle intégrées au langage
       - ✅ Spécifications : 12 fiches de conception (genèse, manifeste et fiches techniques)
       - ✅ Grammaire ANTLR4 et génération avec Maven
