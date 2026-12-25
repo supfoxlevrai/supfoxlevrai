@@ -57,16 +57,17 @@ Qu'est-ce que je pourrais dire pour me présenter...🤔💭
 * **Maîtrisés**
 
 [![Langages maîtrisés](https://skillicons.dev/icons?i=java,js,py,html,css)](https://skillicons.dev "JAVA, JAVASCRIPT, PYTHON, HTML, CSS")
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=plastic&logo=postgresql&logoColor=white "SQL")
 
 
 * **En cours d'apprentissage / Approfondissement**
 
-[![Langages en apprentissage](https://skillicons.dev/icons?i=ts,c,cpp,cs,rust,kotlin,php,ruby)](https://skillicons.dev "TYPESCRIPT, C, C++, C#, RUST, KOTLIN, PHP, RUBY")
+[![Langages en apprentissage](https://skillicons.dev/icons?i=ts,c,cpp,cs,rust,kotlin,php,ruby,go)](https://skillicons.dev "TYPESCRIPT, C, C++, C#, RUST, KOTLIN, PHP, RUBY, GOLANG")
 ![ActionScript](https://img.shields.io/badge/ActionScript-E34F26?style=plastic&logo=actionscript&logoColor=white "ActionScript Défunt — (Pour la culture) ET pour NScript")
 
 #### 🚀 Frameworks & Runtimes
 
-[![Runtimes](https://skillicons.dev/icons?i=nodejs,spring)](https://skillicons.dev "NODE.JS, SPRINGBOOT")
+[![Runtimes](https://skillicons.dev/icons?i=nodejs,spring,react)](https://skillicons.dev "NODE.JS, SPRINGBOOT, REACTJS")
 
 #### **Scripting & Automatisation**
 
@@ -74,11 +75,11 @@ Qu'est-ce que je pourrais dire pour me présenter...🤔💭
 
 #### 🗄️ Bases de données
 
-[![Bases de données](https://skillicons.dev/icons?i=postgres,mysql)](https://skillicons.dev "POSTGRESQL, MYSQL")
+[![Bases de données](https://skillicons.dev/icons?i=postgres,mysql,sqlite,mariadb)](https://skillicons.dev "POSTGRESQL, MYSQL, MARIADB,  SQLITE")
 
 #### ⚙️ Outils, Monitoring & Analyse
 
-[![Outils](https://skillicons.dev/icons?i=git,grafana)](https://skillicons.dev "GIT, GRAFANA")
+[![Outils](https://skillicons.dev/icons?i=git,grafana,docker)](https://skillicons.dev "GIT, GRAFANA, DOCKER")
 
 #### 🐧 Systèmes & Environnements
 
