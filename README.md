@@ -83,7 +83,7 @@ Qu'est-ce que je pourrais dire pour me présenter...🤔💭
 
 #### 🐧 Systèmes & Environnements
 
-[![Environnements](https://skillicons.dev/icons?i=linux,ubuntu,windows)](https://skillicons.dev "LLINUX, UBUNTU, WINDOWS (, pas de macOS🥱)")
+[![Environnements](https://skillicons.dev/icons?i=linux,ubuntu,windows)](https://skillicons.dev "LINUX, UBUNTU, WINDOWS (, pas de macOS🥱)")
 ---
 
 ### 📫 Me contacter
@@ -95,4 +95,4 @@ Qu'est-ce que je pourrais dire pour me présenter...🤔💭
 
 *****PS**: Il est possible que certains courriels ne me parviennent pas sur ma messagerie universitaire. Veuillez également m'envoyer sur ma messagerie professionnelle***
 
-[![EasterEgg](https://img.shields.io/badge/-Secret_Techs-black?style=flat-square&logo=linux)](https://media.tenor.com/NeJfHqkmdMIAAAAj/tux-linux-penguin.gif "Langage_en_cours_de_developpement:nscript,nml,nshake,ssl,real/nreal,kash,panache")
+[![EasterEgg](https://img.shields.io/badge/-Secret_Techs-black?style=flat-square&logo=linux)](https://media.tenor.com/NeJfHqkmdMIAAAAj/tux-linux-penguin.gif "Langage_en_cours_de_developpement:nscript,nml,nshake,ssl,real/nreal,kash,panache,noclass")
